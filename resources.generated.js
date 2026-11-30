@@ -10,6 +10,33 @@
     featured: true
   },
   {
+    name: "Pole Data KPI SS",
+    category: "Excel",
+    url: "Pole Data KPI Analytics FY27.xlsx",
+    owner: "Data Team",
+    description: "KPI 3 stages, online units, path uploaded",
+    pinned: true,
+    featured: true
+  },
+  {
+    name: "Vetting Excel from CS Team",
+    category: "Excel",
+    url: "Excel Vetting results from CS team",
+    owner: "Data Team",
+    description: "Vetting AU customer, CS",
+    pinned: true,
+    featured: true
+  },
+  {
+    name: "Audit list CY26 and CY27",
+    category: "Excel",
+    url: "FY27 Audit List.xlsx",
+    owner: "Data Team",
+    description: "Audit list, path audit",
+    pinned: true,
+    featured: true
+  },
+  {
     name: "Kakitangan",
     category: "Staff Welfare",
     url: "https://kakitangan.com/",
@@ -35,16 +62,6 @@
     owner: "Data Team",
     description: "Main data team dashboard shortcut. Add the Power BI report link here.",
     tags: ["dashboard", "power bi", "weekly", "kpi"],
-    pinned: true,
-    featured: true
-  },
-  {
-    name: "Alert Portal",
-    category: "Automation",
-    url: "https://indtechnologyinc.sharepoint.com/:f:/s/IND.TDataTeam/IgCmWfqR7HJ5TbNVGEviQN9xAXZ8B23w736lFkcWnk0CjaE?e=tImULw",
-    owner: "Data Team",
-    description: "Top-level OneDrive folder for alert portal work.",
-    tags: ["folder", "alert", "portal"],
     pinned: true,
     featured: true
   },
@@ -122,15 +139,6 @@
     pinned: false
   },
   {
-    name: "EFD-360",
-    category: "Data Sources",
-    url: "https://indtechnologyinc.sharepoint.com/:f:/s/IND.TDataTeam/IgCAAGozVjrfS7ms6BYbqwoNAVr_pt-GGn1dLSnSwdzUICg?e=dLFEWO",
-    owner: "Data Team",
-    description: "Top-level OneDrive folder for EFD-360 data and work files.",
-    tags: ["folder", "efd", "360"],
-    pinned: false
-  },
-  {
     name: "Elevate Your Insights (EYI)",
     category: "Docs",
     url: "https://indtechnologyinc.sharepoint.com/:f:/s/IND.TDataTeam/IgC6rTHbsgOZQro5YHD6eDAHAe4nJz7Bo-u8x8oMBHcYdkM?e=XWms0b",
@@ -140,48 +148,12 @@
     pinned: false
   },
   {
-    name: "INDT Enablement",
-    category: "Docs",
-    url: "https://indtechnologyinc.sharepoint.com/:f:/s/IND.TDataTeam/IgCIQzFKRYRNT6RfQ6OTy83mAdPzv6Suh39LGrBXjDWqSZs?e=nGDFh2",
-    owner: "Data Team",
-    description: "Top-level OneDrive folder for enablement material.",
-    tags: ["folder", "enablement"],
-    pinned: false
-  },
-  {
-    name: "Interns_Amelie_Gianni",
-    category: "Docs",
-    url: "https://indtechnologyinc.sharepoint.com/:f:/s/IND.TDataTeam/IgBc_V3e9v7USpTwrSEAxdukAZXfJCfUMCVw4txF15TVVhI?e=1n1MtK",
-    owner: "Data Team",
-    description: "Top-level OneDrive folder for intern work files.",
-    tags: ["folder", "interns"],
-    pinned: false
-  },
-  {
-    name: "Investigations",
-    category: "Data Sources",
-    url: "https://indtechnologyinc.sharepoint.com/:f:/s/IND.TDataTeam/IgDFMVS8PZc8TpgSO2iY_-ADAQJwF31MJhanR1l7oQhWVQg?e=uI34ug",
-    owner: "Data Team",
-    description: "Top-level OneDrive folder for investigation files.",
-    tags: ["folder", "investigations"],
-    pinned: false
-  },
-  {
     name: "Machine Learning",
     category: "Data Sources",
     url: "https://indtechnologyinc.sharepoint.com/:f:/s/IND.TDataTeam/IgCa5oqLsoZpR5u8lc7wSGlrAYmSYklpr5Aj9CgFpDVw2TM?e=o0wuD3",
     owner: "Data Team",
     description: "Top-level OneDrive folder for machine learning work.",
     tags: ["folder", "machine", "learning"],
-    pinned: false
-  },
-  {
-    name: "Office Development Report",
-    category: "Docs",
-    url: "https://indtechnologyinc.sharepoint.com/:f:/s/IND.TDataTeam/IgAQgZJ9KL_VQZBk0CmG44pyAVhLOrLn8cxr5_njlctuLcY?e=Sq7Adz",
-    owner: "Data Team",
-    description: "Top-level OneDrive folder for office development reporting.",
-    tags: ["folder", "office", "development", "report"],
     pinned: false
   },
   {
@@ -195,30 +167,12 @@
     featured: true
   },
   {
-    name: "Phase Checking",
-    category: "Data Sources",
-    url: "https://indtechnologyinc.sharepoint.com/:f:/s/IND.TDataTeam/IgCX5Y-PL5QGRZI9SUo-_tCZARvXNl2YhtCQGYZgdCHD8XE?e=t18rzK",
-    owner: "Data Team",
-    description: "Top-level OneDrive folder for phase checking files.",
-    tags: ["folder", "phase", "checking"],
-    pinned: false
-  },
-  {
     name: "Recordings",
     category: "Docs",
     url: "https://indtechnologyinc.sharepoint.com/:f:/s/IND.TDataTeam/IgCLB0CGb9uNRpbDNI8qED24AbKihZDiFPynUTAyYH_mQFc?e=OhJsB6",
     owner: "Data Team",
     description: "Top-level OneDrive folder for recordings.",
     tags: ["folder", "recordings"],
-    pinned: false
-  },
-  {
-    name: "Soft Opening KL Office",
-    category: "Docs",
-    url: "https://indtechnologyinc.sharepoint.com/:f:/s/IND.TDataTeam/IgDAduRKY14yRI-d7yb0U13sAUmz3d62BoH6nhtoC1Q0BIU?e=qIDbfN",
-    owner: "Data Team",
-    description: "Top-level OneDrive folder for KL office soft opening material.",
-    tags: ["folder", "soft", "opening", "kl"],
     pinned: false
   },
   {
@@ -250,40 +204,12 @@
     pinned: false
   },
   {
-    name: "Vetting AU 2025",
-    category: "Data Sources",
-    url: "https://indtechnologyinc.sharepoint.com/:f:/s/IND.TDataTeam/IgCYPbxryNh6TbXL1VaK5n82ASZzwuqXc6hR1FiqQvQPGc4?e=KIjGU4",
-    owner: "Data Team",
-    description: "Top-level OneDrive folder for AU 2025 vetting files.",
-    tags: ["folder", "vetting", "au", "2025"],
-    pinned: false
-  },
-  {
     name: "Workshop",
     category: "Docs",
     url: "https://indtechnologyinc.sharepoint.com/:f:/s/IND.TDataTeam/IgBw0vXj4d7bS6bMCA83jbfYAUylExUJYuEjZMzBaX_8jwU?e=8K7zsO",
     owner: "Data Team",
     description: "Top-level OneDrive folder for workshop material.",
     tags: ["folder", "workshop"],
-    pinned: false
-  },
- 
-  {
-    name: "EFD FMP- US (PPL) updated (1)",
-    category: "Excel",
-    url: "https://indtechnologyinc.sharepoint.com/:x:/s/IND.TDataTeam/IQDYF-6RuhpXRbEesvulRqXeASCD-q3GhQGrHQZGFDZtGh8?e=n4Nkp2",
-    owner: "Data Team",
-    description: "Excel workbook in the main OneDrive folder.",
-    tags: ["excel", "efd", "ppl"],
-    pinned: false
-  },
-  {
-    name: "Frequently Asked Questions - Pole Data",
-    category: "Docs",
-    url: "https://indtechnologyinc.sharepoint.com/:w:/s/IND.TDataTeam/IQCW5n-uiD74RowmeFHHF2v1AVSX009CXZ-4vkw7Do1rLr4?e=KtMAM2",
-    owner: "Data Team",
-    description: "Word document for pole data FAQs.",
-    tags: ["faq", "pole", "data"],
     pinned: false
   },
   {
@@ -295,14 +221,5 @@
     tags: ["shortcut", "kl", "meeting", "minutes"],
     pinned: false,
     featured: true
-  },
-  {
-    name: "Questions for Joceline and Caitlin",
-    category: "Docs",
-    url: "https://indtechnologyinc.sharepoint.com/:w:/s/IND.TDataTeam/IQCvYT7vdXk6TqbKAu5UwtBXAUDmbJt1UyGybLhexsw8NNI?e=35SAL8",
-    owner: "Data Team",
-    description: "Word document in the main OneDrive folder.",
-    tags: ["questions", "document"],
-    pinned: false
   }
 ];
