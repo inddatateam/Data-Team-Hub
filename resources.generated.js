@@ -10,7 +10,7 @@
     featured: true
   },
   {
-    name: "Pole Data KPI SS",
+    name: "Pole Data KPI Spreadsheet",
     category: "Excel",
     url: "Pole Data KPI Analytics FY27.xlsx",
     owner: "Data Team",
@@ -109,15 +109,6 @@
     owner: "Data Team",
     description: "List of customer unit installed management spreadsheets.",
     tags: ["customers", "excel", "management"],
-    pinned: false
-  },
-  {
-    name: "Data Audit",
-    category: "Data Sources",
-    url: "https://indtechnologyinc.sharepoint.com/:f:/s/IND.TDataTeam/IgC6GjitJkesQpgUNTXOYBHQAcdt0qhNb6gha7bF5KZoVSg?e=aGRLkl",
-    owner: "Data Team",
-    description: "Top-level OneDrive folder for data audit work.",
-    tags: ["folder", "data", "audit"],
     pinned: false
   },
   {
