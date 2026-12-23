@@ -37,6 +37,15 @@
     featured: true
   },
   {
+    name: "Hana PDT - ChatGPT",
+    category: "Specialized AI Assistant for Data Team",
+    url: "https://chatgpt.com/g/g-p-6af526d8a22081919468afc9aeb81f0d/project",
+    owner: "Data Team",
+    description: "Generative AI, Workflow Automation, Knowledge Management, Geospatial Data Processing, Data Engineering, Employee Productivity",
+    pinned: true,
+    featured: true
+  },
+  {
     name: "Kakitangan",
     category: "Staff Welfare",
     url: "https://kakitangan.com/",
@@ -45,7 +54,16 @@
     pinned: true,
     featured: true
   },
-    {
+  {
+    name: "Employment Hero",
+    category: "Performance and Goal Management",
+    url: "https://secure.employmenthero.com/app/v2/organisations/110339/dashboard",
+    owner: "Data Team",
+    description: "Manage 1:1 meetings, track progress and personal and team OKRs, Monitor Individual KPIs.",
+    pinned: true,
+    featured: true
+  },
+  {
     name: "Pole Pinning & Excel 360 Tool",
     category: "Automation",
     url: "#",
