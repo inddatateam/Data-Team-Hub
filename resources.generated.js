@@ -230,5 +230,35 @@
     tags: ["shortcut", "kl", "meeting", "minutes"],
     pinned: false,
     featured: true
-  }
+  },
+  {
+    name: "Tableau",
+    category: "Data Sources",
+    url: "https://tableau.efd-portal.com/#/signin?disableAutoSignin=yes",
+    owner: "Data Team",
+    description: "Tableau website for Deep dive.",
+    tags: ["folder", "resource"],
+    pinned: false,
+    featured: false
+},
+{
+    name: "Zendesk",
+    category: "Data Sources",
+    url: "https://indt19.zendesk.com/auth/v3/signin?return_to=https%3A%2F%2Findt19.zendesk.com%2Fagent&role=agent",
+    owner: "Data Team",
+    description: "Zendesk Ticket Shortcut.",
+    tags: ["Customers", "resource"],
+    pinned: true,
+    featured: false
+},
+{
+    name: "Integrated Management System (IMS)",
+    category: "Management Tools",
+    url: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=W3NpajSodEe_mNF8LkabDRi_oydmtEVAo8GDrL0xjBZUREhXN1BOQkVYNkFZQk1UTlRCVk0wODM3VSQlQCN0PWcu&origin=Invitation&channel=1",
+    owner: "Data Team",
+    description: "IMS Shortcut",
+    tags: ["management tools", "resource"],
+    pinned: true,
+    featured: false
+}
 ];
