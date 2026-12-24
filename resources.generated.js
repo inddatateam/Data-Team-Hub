@@ -64,6 +64,15 @@
     featured: true
   },
   {
+    name: "EFD Portal US",
+    category: "EFD Platform",
+    url: "https://efd-portal.com/",
+    owner: "Data Team",
+    description: "US Customer Legacy Portal",
+    pinned: true,
+    featured: true
+  },
+  {
     name: "Pole Pinning & Excel 360 Tool",
     category: "Automation",
     url: "#",
