@@ -74,19 +74,37 @@
   },
   {
     name: "EFD Portal AU",
-    category: "EFD Platform (AU)",
+    category: "EFD Platform",
     url: "https://www.efd-portal.com.au/Login",
     owner: "Data Team",
-    description: "AU Customer Legacy Portal",
+    description: "Legacy EFD platform for monitoring and managing AU customer networks.",
     pinned: true,
     featured: true
   },
   {
     name: "EFD360 AU",
-    category: "EFD360 Platform (AU)",
+    category: "EFD360 Platform",
     url: "https://efd360.com.au/sign-in",
     owner: "Data Team",
     description: "AU EFD360 Platform",
+    pinned: true,
+    featured: true
+  },
+  {
+    name: "Path Tracking Worksheet",
+    category: "Excel",
+    url: "https://indtechnologyinc.sharepoint.com/:x:/s/IND.TDataTeam/cQo-8vmR79V2SZnh5RKefcI9EgUDFakPO3Xff3iG9kWKVzPg9w",
+    owner: "Data Team",
+    description: "Data Team worksheet for tracking path creation, progress, uploads, and completion status across customer circuits.",
+    pinned: true,
+    featured: true
+  },
+  {
+    name: "Weekly New Units FY27",
+    category: "Excel",
+    url: "https://indtechnologyinc.sharepoint.com/:x:/s/IND.TDataTeam/cQoDdF-7HWT4S792MJNIMfzOEgUDvG2azC10uLuBY7fIvHLiMQ",
+    owner: "Data Team",
+    description: "DT worksheet for tracking newly installed and commissioned EFD units throughout FY27.",
     pinned: true,
     featured: true
   },
