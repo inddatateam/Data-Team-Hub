@@ -73,6 +73,24 @@
     featured: true
   },
   {
+    name: "EFD Portal AU",
+    category: "EFD Platform (AU)",
+    url: "https://www.efd-portal.com.au/Login",
+    owner: "Data Team",
+    description: "AU Customer Legacy Portal",
+    pinned: true,
+    featured: true
+  },
+  {
+    name: "EFD360 AU",
+    category: "EFD360 Platform (AU)",
+    url: "https://efd360.com.au/sign-in",
+    owner: "Data Team",
+    description: "AU EFD360 Platform",
+    pinned: true,
+    featured: true
+  },
+  {
     name: "Pole Pinning & Excel 360 Tool",
     category: "Automation",
     url: "#",
